@@ -1,0 +1,6 @@
+{
+  "name": "Papan Pintar Hewan",
+  "description": "Game edukatif interaktif untuk 24 siswa TK B mengelompokkan hewan sesuai jenisnya di papan kategori depan kelas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
